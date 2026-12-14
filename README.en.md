@@ -6,6 +6,17 @@ Codex · 2026.12.13 · [Русский](README.md)
 
 [Features](#features) · [Install](#install) · [Commands](#commands) · [FAQ](#faq)
 
+## Standalone repositories
+
+Use these repositories for current versions and individual installation:
+
+| Skill | Purpose |
+| :--- | :--- |
+| [Decision Journal](https://github.com/NGerasimoB/decision-journal#readme) | Record decisions, predictions and actual outcomes without rewriting the original rationale. |
+| [Twelve Week Year](https://github.com/NGerasimoB/twelve-week-year#readme) | Plan a 12-week cycle, balance workload and review weekly results. |
+
+Copies here remain available for existing installations. Install each skill from one source only.
+
 <a name="features"></a>
 
 ## What Planning Tools does
@@ -33,7 +44,7 @@ Six drafted lessons can still miss a launch if recording and review were never s
 
 <a name="install"></a>
 
-## Installation
+## Installing from the bundle
 
 To install a subset, keep only the required mappings after checking dependencies.
 
